@@ -82,17 +82,15 @@ E a aba **Explore** sugere filmes e livros a partir de modelos de recomendação
   <img src=".github/assets/no-03-claro.svg" width="100%" alt="Fio vermelho com uma laçada, amarrado no nó 03">
 </picture>
 
-## O meu nó
+## O meu papel
 
-Fui um dos cinco desenvolvedores do Node. Este é o pedaço do fio que passou pelas minhas mãos:
+Fui um dos cinco desenvolvedores do Node. Fiquei responsável por:
 
-<!-- TODO: confirmar esta lista. Ela foi montada a partir dos commits do repositório original. -->
-
-- **Os três fluxos de criação.** Construí o front-end de adicionar node, entrada de diário e post: formulários, limites de mídia e de texto, e as telas de conclusão.
-- **A busca de mídia.** As telas que consultam filmes, séries, livros e músicas e devolvem o resultado dentro de cada fluxo.
-- **Feed e diário.** Ajustes no feed For You e a lista e os cards do diário.
-- **Recomendação de livros.** A integração do modelo de livros com o Google Books.
-- **Revisão de código.** Revisei e integrei pull requests da equipe na branch de desenvolvimento.
+- **Os três fluxos de criação:** construí o front-end de adicionar node, entrada de diário e post: formulários, limites de mídia e de texto, e as telas de conclusão.
+- **A busca de mídia:** as telas que consultam filmes, séries, livros e músicas e devolvem o resultado dentro de cada fluxo.
+- **Feed e diário:** ajustes no feed For You e a lista e os cards do diário.
+- **Recomendação de livros:** a integração do modelo de livros com o Google Books.
+- **Revisão de código:** revisei e integrei pull requests da equipe na branch de desenvolvimento.
 
 > [!TIP]
 > **No caminho, pratiquei:** SwiftUI com componentes UIKit · consumo de três APIs REST · CloudKit · Core ML · trabalho em equipe com branches e pull requests.
@@ -103,22 +101,22 @@ Fui um dos cinco desenvolvedores do Node. Este é o pedaço do fio que passou pe
   <img src=".github/assets/no-04-claro.svg" width="100%" alt="Fio vermelho com uma laçada, amarrado no nó 04">
 </picture>
 
-## A trama
+## Arquitetura
 
 Por baixo dos cards, o caminho que uma mídia faz dentro do app:
 
 ```mermaid
 %%{init: {'theme':'base','themeVariables':{'primaryColor':'#FEFAF4','primaryTextColor':'#1A0A08','primaryBorderColor':'#C30101','lineColor':'#C30101','clusterBkg':'#FEFAF4','clusterBorder':'#C30101','fontFamily':'Helvetica, Arial, sans-serif'}}}%%
 flowchart LR
-  subgraph fontes["fontes"]
-    TMDB["TMDb<br/>filmes e séries"]
-    GB["Google Books<br/>livros"]
-    AM["Apple Music<br/>músicas"]
+  subgraph fontes["Fontes"]
+    TMDB["TMDb<br/>Filmes e séries"]
+    GB["Google Books<br/>Livros"]
+    AM["Apple Music<br/>Músicas"]
   end
-  fontes --> MI(["MediaItem<br/>um formato só"])
-  MI --> N["Node<br/>até 4 mídias"]
-  MI --> D["Diary<br/>datas · nota · review"]
-  MI --> P["Post<br/>até 10 mídias"]
+  fontes --> MI(["MediaItem<br/>Um formato só"])
+  MI --> N["Node<br/>Até 4 mídias"]
+  MI --> D["Diary<br/>Datas · Nota · Review"]
+  MI --> P["Post<br/>Até 10 mídias"]
   N --> CK[("CloudKit")]
   D --> CK
   P --> CK
@@ -128,33 +126,28 @@ flowchart LR
   class MI,CK,ML no
 ```
 
-Três decisões que seguram a trama:
+Três decisões técnicas:
 
-1. **Um formato para quatro mídias.** Cada API responde de um jeito. O `MediaItem` normaliza tudo, e o resto do app não precisa saber de onde a mídia veio.
-2. **Social sem servidor próprio.** Usuários, seguidores, nodes, entradas de diário e posts vivem no CloudKit.
-3. **Recomendação no aparelho.** Dois modelos de recomendação treinados no CreateML, um para filmes e outro para livros, rodam com Core ML na aba Explore.
+1. **Um formato para quatro mídias:** cada API responde de um jeito. O `MediaItem` normaliza tudo, e o resto do app não precisa saber de onde a mídia veio.
+2. **Social sem servidor próprio:** usuários, seguidores, nodes, entradas de diário e posts vivem no CloudKit.
+3. **Recomendação no aparelho:** dois modelos de recomendação treinados no CreateML, um para filmes e outro para livros, rodam com Core ML na aba Explore.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset=".github/assets/no-05-escuro.svg">
   <img src=".github/assets/no-05-claro.svg" width="100%" alt="Fio vermelho com uma laçada, amarrado no nó 05">
 </picture>
 
-## O fio em números
+## Em números
 
 | 9 semanas | 5 pessoas | 3 APIs | 30+ pull requests |
 |:---:|:---:|:---:|:---:|
-| <sub>de junho a agosto de 2025</sub> | <sub>desenvolvimento em equipe</sub> | <sub>TMDb · Google Books · Apple Music</sub> | <sub>revisados antes de entrar</sub> |
+| <sub>de maio a julho de 2025</sub> | <sub>desenvolvimento em equipe</sub> | <sub>TMDb · Google Books · Apple Music</sub> | <sub>revisados antes de entrar</sub> |
 
-Quarto challenge da **Apple Developer Academy**.
-
-### Quem puxou o fio comigo
-
-<!-- TODO: confirmar o nome. No slide de apresentação e no git aparece "Cecília Vianna". -->
-
+### Equipe
 **Agnes Manoel** · **Gabriel Lima** · **Maria Cecília** · **Vinícius Garcia**
 
 <details>
-<summary><b>Por baixo do tecido</b> · a stack completa</summary>
+<summary><b>Stack completa</b></summary>
 <br>
 
 | Camada | Tecnologia |
@@ -171,7 +164,6 @@ Quarto challenge da **Apple Developer Academy**.
 <summary><b>Créditos das fontes</b></summary>
 <br>
 
-> [!NOTE]
 > Textos de atribuição exibidos dentro do app:
 >
 > - *This application uses TMDb and the TMDb APIs but is not endorsed, certified, or otherwise approved by TMDb.*
@@ -186,9 +178,9 @@ Quarto challenge da **Apple Developer Academy**.
   <img src=".github/assets/no-06-claro.svg" width="100%" alt="Fio vermelho com uma laçada, amarrado no nó 06">
 </picture>
 
-## Fim do fio
+## Contato
 
-Quer conversar sobre o Node, sobre SwiftUI ou sobre um projeto seu? A outra ponta está aqui:
+Quer conversar sobre o Node, sobre SwiftUI ou sobre um projeto seu? Me encontre aqui:
 
 <p>
   <a href="https://github.com/marlonribasoficial"><b>GitHub</b></a> ·
