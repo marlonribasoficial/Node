@@ -1,5 +1,5 @@
 <p align="center">
-  <img src=".github/assets/banner.svg" width="100%" alt="Logo do Node em creme sobre fundo vermelho. Um fio creme com laçadas atravessa o banner e amarra quatro nós: filme, livro, série e música.">
+  <img src=".github/assets/banner.svg" width="100%" alt="Logo do Node em vermelho, centralizado sobre fundo creme com blocos pixelados vermelhos na base. Um fio vermelho pulsante com laçadas amarra quatro nós: filme, livro, série e música.">
 </p>
 
 <p align="center">
