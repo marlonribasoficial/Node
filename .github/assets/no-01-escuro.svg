@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 90" width="1280" height="90" role="img" aria-label="Divisor: um fio com laçada amarrado no nó 01">
+<style>.f{stroke-dasharray:1430;animation:p 1.8s ease-out both}@keyframes p{from{stroke-dashoffset:1430}to{stroke-dashoffset:0}}@media (prefers-reduced-motion:reduce){.f{animation:none}}</style>
+<path class="f" d="M -10 52 C 120 52 180 24 290 30 C 380 35 420 70 480 60 C 530 52 520 14 490 18 C 462 22 470 60 520 58 C 600 55 660 40 740 44 C 860 50 980 70 1100 56 C 1180 47 1230 40 1290 40" fill="none" stroke="#F3E6D3" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="740" cy="44" r="9" fill="#F3E6D3"/><circle cx="740" cy="44" r="3.5" fill="#0D1117"/>
+<text x="740" y="78" text-anchor="middle" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="15" font-weight="700" letter-spacing="2" fill="#F3E6D3">NÓ 01</text>
+</svg>
