@@ -39,7 +39,7 @@ O **Node** transforma essa ligação no conteúdo principal. Você junta mídias
 
 ## Três jeitos de amarrar
 
-<img align="right" width="210" src=".github/assets/frame-feed.svg" alt="Tela Feed do Node, pendurada por um fio vermelho: cards de nodes com capas de músicas e as abas For You e Friends">
+<img align="right" width="210" src=".github/assets/frame-feed.svg" alt="Tela Feed do Node, pendurada por um fio vermelho: nodes com capas de músicas e as abas For You e Friends">
 
 ### Nodes
 
@@ -52,7 +52,7 @@ Os nodes aparecem no feed, em duas abas: **For You** e **Friends**.
 
 <br clear="right">
 
-<img align="left" width="210" src=".github/assets/frame-diario.svg" alt="Tela Diary do Node, pendurada por um fio vermelho: lista de mídias com datas de início e fim e notas">
+<img align="left" width="210" src=".github/assets/frame-diario.svg" alt="Tela Diary do Node, pendurada por um fio vermelho: músicas com datas de início e fim, nota e favorito, e filtros por tipo de mídia">
 
 ### Diary
 
@@ -65,7 +65,7 @@ A review escrita ali pode virar publicação.
 
 <br clear="left">
 
-<img align="right" width="210" src=".github/assets/frame-perfil.svg" alt="Tela de perfil do Node, pendurada por um fio vermelho: foto, seguidores e as abas Posts e Nodes">
+<img align="right" width="210" src=".github/assets/frame-post.svg" alt="Tela de um post do Node, pendurada por um fio vermelho: imagem de capa, título, mídias mencionadas e o texto do post">
 
 ### Posts
 
@@ -84,15 +84,18 @@ E a aba **Explore** sugere filmes e livros a partir de modelos de recomendação
 
 ## O meu papel
 
-Fui um dos cinco desenvolvedores do Node. Fiquei responsável por:
+Fui um dos cinco desenvolvedores do Node. Trabalhei no front-end e na integração com as três APIs de mídia.
 
-- **Os três fluxos de criação:** construí o front-end de adicionar node, entrada de diário e post: formulários, limites de mídia e de texto, e as telas de conclusão.
-- **A busca de mídia:** as telas que consultam filmes, séries, livros e músicas e devolvem o resultado dentro de cada fluxo.
-- **Feed e diário:** ajustes no feed For You e a lista e os cards do diário.
-- **Recomendação de livros:** a integração do modelo de livros com o Google Books.
-- **Revisão de código:** revisei e integrei pull requests da equipe na branch de desenvolvimento.
+<p align="center">
+  <img src=".github/assets/papel.svg" width="100%" alt="À esquerda, o bloco Front-end em SwiftUI com componentes UIKit: criar node, criar diário, criar post, busca de mídia, feed For You e cards do diário. Fios vermelhos ligam esse bloco às três APIs que integrei: TMDb para filmes e séries, Google Books para livros e Apple Music para músicas.">
+</p>
 
-**Tecnologias que usei:** SwiftUI com componentes UIKit · consumo de três APIs REST · CloudKit · Core ML · trabalho em equipe com branches e pull requests.
+| | O que eu fiz |
+|---|---|
+| **Fluxos de criação** | Construí o front-end de adicionar node, entrada de diário e post: formulários, limites de mídia e de texto, e as telas de conclusão. |
+| **Busca de mídia** | As telas que consultam filmes, séries, livros e músicas nas três APIs e devolvem o resultado dentro de cada fluxo. |
+| **Feed e diário** | Ajustes no feed For You, e a lista e os cards do diário. |
+| **Revisão de código** | Revisei e integrei pull requests da equipe na branch de desenvolvimento. |
 
 <a id="trama"></a>
 <picture>
