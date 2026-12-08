@@ -107,26 +107,9 @@ Fui um dos cinco desenvolvedores do Node. Trabalhei no front-end e na integraç�
 
 Por baixo dos cards, o caminho que uma mídia faz dentro do app:
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'primaryColor':'#FEFAF4','primaryTextColor':'#1A0A08','primaryBorderColor':'#C30101','lineColor':'#C30101','clusterBkg':'#FEFAF4','clusterBorder':'#C30101','fontFamily':'Helvetica, Arial, sans-serif'}}}%%
-flowchart LR
-  subgraph fontes["Fontes"]
-    TMDB["TMDb<br/>Filmes e séries"]
-    GB["Google Books<br/>Livros"]
-    AM["Apple Music<br/>Músicas"]
-  end
-  fontes --> MI(["MediaItem<br/>Um formato só"])
-  MI --> N["Node<br/>Até 4 mídias"]
-  MI --> D["Diary<br/>Datas · Nota · Review"]
-  MI --> P["Post<br/>Até 10 mídias"]
-  N --> CK[("CloudKit")]
-  D --> CK
-  P --> CK
-  CK --> F["Feed<br/>For You · Friends"]
-  ML["Core ML<br/>modelos do CreateML"] --> E["Explore<br/>recomendações"]
-  classDef no fill:#C30101,stroke:#C30101,color:#FEFAF4
-  class MI,CK,ML no
-```
+<p align="center">
+  <img src=".github/assets/arquitetura.svg" width="100%" alt="Arquitetura do Node. As três fontes, TMDb para filmes e séries, Google Books para livros e Apple Music para músicas, chegam ao MediaItem, que deixa tudo num formato só. Dele saem Node com até 4 mídias, Diary com datas, nota e review, e Post com até 10 mídias. Os três são salvos no CloudKit, que alimenta o Feed nas abas For You e Friends. Separado, o Core ML roda modelos do CreateML e gera as recomendações da aba Explore.">
+</p>
 
 Três decisões técnicas:
 
@@ -146,7 +129,7 @@ Três decisões técnicas:
 | <sub>de maio a julho de 2025</sub> | <sub>desenvolvimento em equipe</sub> | <sub>TMDb · Google Books · Apple Music</sub> | <sub>revisados antes de entrar</sub> |
 
 ### Equipe
-**Agnes Manoel** · **Gabriel Lima** · **Maria Cecília** · **Vinícius Garcia**
+[**Agnes Manoel**](https://www.linkedin.com/in/agnes-manoel/) · [**Gabriel Lima**](https://www.linkedin.com/in/gabriel-lima-239718304/) · [**Maria Cecília**](https://www.linkedin.com/in/cec%C3%ADlia-vianna-708a67285/) · [**Vinícius Garcia**](https://www.linkedin.com/in/vinicius-garcia-do-nascimento-69229a306/)
 
 <details>
 <summary><b>Stack completa</b></summary>
