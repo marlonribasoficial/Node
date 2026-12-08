@@ -92,8 +92,7 @@ Fui um dos cinco desenvolvedores do Node. Fiquei responsável por:
 - **Recomendação de livros:** a integração do modelo de livros com o Google Books.
 - **Revisão de código:** revisei e integrei pull requests da equipe na branch de desenvolvimento.
 
-> [!TIP]
-> **No caminho, pratiquei:** SwiftUI com componentes UIKit · consumo de três APIs REST · CloudKit · Core ML · trabalho em equipe com branches e pull requests.
+**Tecnologias que usei:** SwiftUI com componentes UIKit · consumo de três APIs REST · CloudKit · Core ML · trabalho em equipe com branches e pull requests.
 
 <a id="trama"></a>
 <picture>
