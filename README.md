@@ -129,7 +129,7 @@ Três decisões técnicas:
 | <sub>de maio a julho de 2025</sub> | <sub>desenvolvimento em equipe</sub> | <sub>TMDb · Google Books · Apple Music</sub> | <sub>revisados antes de entrar</sub> |
 
 ### Equipe
-[**Agnes Manoel**](https://www.linkedin.com/in/agnes-manoel/) · [**Gabriel Lima**](https://www.linkedin.com/in/gabriel-lima-239718304/) · [**Maria Cecília**](https://www.linkedin.com/in/cec%C3%ADlia-vianna-708a67285/) · [**Vinícius Garcia**](https://www.linkedin.com/in/vinicius-garcia-do-nascimento-69229a306/)
+[**Agnes Manoel**](https://www.linkedin.com/in/agnes-manoel/) · [**Gabriel Lima**](https://www.linkedin.com/in/gabriel-lima-239718304/) · [**Cecília Vianna**](https://www.linkedin.com/in/cec%C3%ADlia-vianna-708a67285/) · [**Vinícius Garcia**](https://www.linkedin.com/in/vinicius-garcia-do-nascimento-69229a306/)
 
 <details>
 <summary><b>Stack completa</b></summary>
