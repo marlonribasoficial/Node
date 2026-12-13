@@ -122,13 +122,7 @@ Três decisões técnicas:
   <img src=".github/assets/no-05-claro.svg" width="100%" alt="Fio vermelho com uma laçada, amarrado no nó 05">
 </picture>
 
-## Em números
-
-| 9 semanas | 5 pessoas | 3 APIs | 30+ pull requests |
-|:---:|:---:|:---:|:---:|
-| <sub>de maio a julho de 2025</sub> | <sub>desenvolvimento em equipe</sub> | <sub>TMDb · Google Books · Apple Music</sub> | <sub>revisados antes de entrar</sub> |
-
-### Equipe
+## Equipe
 - [**Agnes Manoel**](https://www.linkedin.com/in/agnes-manoel/)
 - [**Gabriel Lima**](https://www.linkedin.com/in/gabriel-lima-239718304/)
 - [**Cecília Vianna**](https://www.linkedin.com/in/cec%C3%ADlia-vianna-708a67285/)
